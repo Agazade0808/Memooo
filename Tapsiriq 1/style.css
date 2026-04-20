@@ -1,0 +1,44 @@
+body {
+    background-color: grey;
+}
+
+.green {
+    position: relative;
+    top: 50px;
+    left: 100px;
+    width: 150px;
+    height: 150px;
+    background-color: green;
+    z-index: 1;
+}
+
+.blue {
+    position: absolute;
+    top: 50px;
+    left: 270px;
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    z-index: 2;
+}
+
+.yellow {
+    position: absolute;
+    top: 130px;
+    left: 180px;
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    z-index: 3;
+}
+
+.red {
+    position: absolute;
+    top: 130px;
+    left: 350px;
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    z-index: 4;
+}
+
